@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <title>天気と服装</title>
+    <style>
+        /* 見た目の設定 */
+        h1 {
+            font-family: sans-serif; /* 角ゴシック系のフォント */
+            color: blue; /* 青色 */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>今日の天気は何？</h1>
+
+    <button onclick="showSunny()">晴れ</button>
+    <button onclick="showCloudy()">曇り</button>
+    <button onclick="showRainy()">雨</button>
+
+    <script>
+        // 「晴れ」ボタンが押された時の命令
+        function showSunny() {
+            alert(
+                "☀️ 晴れの日のアドバイス\n\n" +
+                "服装：Tシャツや半袖がおすすめです。\n" +
+                "持ち物：帽子や日焼け止めを忘れずに。\n" +
+                "気をつけて！：熱中症に注意しましょう。"
+            );
+        }
+
+        // 「曇り」ボタンが押された時の命令
+        function showCloudy() {
+            alert(
+                "☁️ 曇りの日のアドバイス\n\n" +
+                "服装：羽織るものがあると安心です。\n" +
+                "持ち物：念のため折りたたみ傘を。\n" +
+                "気をつけて！：紫外線対策も忘れずに。"
+            );
+        }
+
+        // 「雨」ボタンが押された時の命令
+        function showRainy() {
+            alert(
+                "☔️ 雨の日のアドバイス\n\n" +
+                "服装：濡れても良い服や靴を選びましょう。\n" +
+                "持ち物：傘は必須です。タオルも便利。\n" +
+                "気をつけて！：足元が滑りやすいので注意。"
+            );
+        }
+    </script>
+
+</body>
+</html>
